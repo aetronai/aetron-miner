@@ -3,8 +3,15 @@
 <p align="center">
   <a href="https://github.com/aetronai/aetron-miner/releases"><strong>Releases</strong></a> &nbsp;·&nbsp;
   <a href="https://docs.aetron.io/docs/mining/getting-started">Quickstart</a> &nbsp;·&nbsp;
-  <a href="https://docs.aetron.io/docs/mining/cli-reference">CLI</a> &nbsp;·&nbsp;
-  <a href="README.ru.md">Русский</a>
+  <a href="https://docs.aetron.io/docs/mining/cli-reference">CLI</a><br>
+  <strong>English</strong> &nbsp;
+  <a href="README.ru.md">Русский</a> &nbsp;
+  <a href="README.zh.md">中文</a> &nbsp;
+  <a href="README.es.md">Español</a> &nbsp;
+  <a href="README.pt.md">Português</a> &nbsp;
+  <a href="README.de.md">Deutsch</a> &nbsp;
+  <a href="README.fr.md">Français</a> &nbsp;
+  <a href="README.tr.md">Türkçe</a>
 </p>
 
 **AETRON Miner** runs AI inference and training jobs on your hardware. When the network assigns a verification, your miner repeats part of another miner’s work and checks the result. [How mining works →](https://docs.aetron.io/docs/mining/overview)

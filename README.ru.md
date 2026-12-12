@@ -3,8 +3,15 @@
 <p align="center">
   <a href="https://github.com/aetronai/aetron-miner/releases"><strong>Релизы</strong></a> &nbsp;·&nbsp;
   <a href="https://docs.aetron.io/ru/docs/mining/getting-started">Первый запуск</a> &nbsp;·&nbsp;
-  <a href="https://docs.aetron.io/ru/docs/mining/cli-reference">CLI</a> &nbsp;·&nbsp;
-  <a href="README.md">English</a>
+  <a href="https://docs.aetron.io/ru/docs/mining/cli-reference">CLI</a><br>
+  <a href="README.md">English</a> &nbsp;
+  <strong>Русский</strong> &nbsp;
+  <a href="README.zh.md">中文</a> &nbsp;
+  <a href="README.es.md">Español</a> &nbsp;
+  <a href="README.pt.md">Português</a> &nbsp;
+  <a href="README.de.md">Deutsch</a> &nbsp;
+  <a href="README.fr.md">Français</a> &nbsp;
+  <a href="README.tr.md">Türkçe</a>
 </p>
 
 **AETRON Miner** выполняет на вашем оборудовании задачи инференса и обучения моделей. Когда сеть поручает проверку, майнер повторяет часть вычислений другого участника и сверяет результат. [Как устроен майнинг →](https://docs.aetron.io/ru/docs/mining/overview)
