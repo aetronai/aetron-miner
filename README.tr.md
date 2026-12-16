@@ -22,10 +22,13 @@
 | --- | --- | --- |
 | Linux x86_64 | [0.0.16][linux] | [Arşiv][archive] · [SHA256][sums] · [İmza][sig] |
 | macOS 26+ · Apple Silicon | [0.0.16][mac] | [Masaüstü yükleyicisi (.pkg)][pkg] |
+| Windows x64 | [0.0.16][win] | [Yükleyici (.exe)][exe] |
 
 **Linux** paketinde komut satırı arayüzü (CLI), arka plan hizmeti (daemon) ve imzalı çalıştırıcı bulunur. Kurulum için arşivi, sağlama toplamlarını içeren dosyayı ve imza dosyasını aynı dizinde tutun.
 
 **macOS** paketi masaüstü uygulamasını içerir. Yükleyiciyi açın, ardından Uygulamalar klasöründen **AETRON Miner**’ı başlatın. Uygulama ilk açılışta çıkarım ortamını indirir.
+
+**Windows** üzerinde standart kullanıcı hesabıyla bir NTFS sürücüsüne kurun. Yükleyicide Authenticode imzası yoktur. Açmadan önce [SHA-256 değerini doğrulayın][win].
 
 ## Linux kurulumu
 
@@ -135,3 +138,5 @@ Resmî istemci kapalı kaynaklıdır. Paketleri [Releases][releases] sayfasında
 [sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
 [sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
 [pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg
+[win]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[exe]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-0.0.16-windows-x86_64-setup.exe

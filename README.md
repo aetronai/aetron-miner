@@ -22,10 +22,13 @@
 | --- | --- | --- |
 | Linux x86_64 | [0.0.16][linux] | [Archive][archive] · [SHA256][sums] · [Signature][sig] |
 | macOS 26+ · Apple Silicon | [0.0.16][mac] | [Desktop installer (.pkg)][pkg] |
+| Windows x64 | [0.0.16][win] | [Installer (.exe)][exe] |
 
 The **Linux** package includes the CLI, daemon and signed runner. Keep the archive, checksums and signature together for installation.
 
 The **macOS** package includes the desktop app. Open the installer, then launch **AETRON Miner** from Applications. The app downloads the inference environment on first launch.
+
+Install **Windows** builds as a standard user on NTFS. The installer has no Authenticode signature. [Check the SHA-256][win] before opening it.
 
 ## Linux setup
 
@@ -135,3 +138,5 @@ The official client is closed source. Use the packages in [Releases][releases]. 
 [sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
 [sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
 [pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg
+[win]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[exe]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-0.0.16-windows-x86_64-setup.exe

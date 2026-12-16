@@ -22,10 +22,13 @@ O **AETRON Miner** executa tarefas de inferência e treino de modelos de IA no s
 | --- | --- | --- |
 | Linux x86_64 | [0.0.16][linux] | [Pacote][archive] · [SHA256][sums] · [Assinatura][sig] |
 | macOS 26+ · Apple Silicon | [0.0.16][mac] | [Instalador da aplicação (.pkg)][pkg] |
+| Windows x64 | [0.0.16][win] | [Instalador (.exe)][exe] |
 
 O pacote para **Linux** inclui a interface de linha de comandos (CLI), o daemon e o executável assinado do runner. Para a instalação, guarde o pacote, as somas de verificação e a assinatura na mesma pasta.
 
 O pacote para **macOS** inclui a aplicação de secretária. Abra o instalador e, em seguida, inicie o **AETRON Miner** a partir da pasta Aplicações. Ao abrir pela primeira vez, a aplicação transfere o ambiente de inferência.
+
+No **Windows**, instale o programa numa unidade NTFS com uma conta de utilizador padrão. O instalador não tem assinatura Authenticode. [Verifique o SHA-256][win] antes de o abrir.
 
 ## Instalação no Linux
 
@@ -135,3 +138,5 @@ O cliente oficial é de código fechado. Transfira os pacotes a partir de [Relea
 [sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
 [sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
 [pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg
+[win]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[exe]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-0.0.16-windows-x86_64-setup.exe

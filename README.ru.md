@@ -22,10 +22,13 @@
 | --- | --- | --- |
 | Linux x86_64 | [0.0.16][linux] | [Архив][archive] · [SHA256][sums] · [Подпись][sig] |
 | macOS 26+ · Apple Silicon | [0.0.16][mac] | [Установщик (.pkg)][pkg] |
+| Windows x64 | [0.0.16][win] | [Установщик (.exe)][exe] |
 
 В архиве для **Linux** находятся CLI, демон и подписанный раннер. Для установки сохраните архив, контрольные суммы и подпись в одной папке.
 
 На **macOS** откройте установщик, затем запустите **AETRON Miner** из папки «Программы». При первом запуске приложение скачает окружение для инференса.
+
+На **Windows** установите майнер на диск NTFS от имени обычного пользователя. У установщика нет подписи Authenticode. Перед запуском [сверьте SHA-256][win].
 
 ## Установка на Linux
 
@@ -135,3 +138,5 @@ aetron-miner status
 [sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
 [sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
 [pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg
+[win]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[exe]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-0.0.16-windows-x86_64-setup.exe

@@ -22,10 +22,13 @@
 | --- | --- | --- |
 | Linux x86_64 | [0.0.16][linux] | [压缩包][archive] · [SHA256][sums] · [签名][sig] |
 | macOS 26+ · Apple Silicon | [0.0.16][mac] | [桌面版安装包 (.pkg)][pkg] |
+| Windows x64 | [0.0.16][win] | [安装程序 (.exe)][exe] |
 
 **Linux** 压缩包中包含命令行工具（CLI）、守护进程和已签名的运行器。安装时，请将压缩包、校验和文件及签名文件放在同一目录中。
 
 **macOS** 安装包中包含桌面应用。打开安装包，完成安装后从“应用程序”文件夹启动 **AETRON Miner**。首次启动时，应用会下载推理环境。
+
+在 **Windows** 上，请用普通用户账户将程序安装到 NTFS 分区。安装程序没有 Authenticode 签名。打开前请[核对 SHA-256][win]。
 
 ## 在 Linux 上安装
 
@@ -135,3 +138,5 @@ aetron-miner status
 [sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
 [sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
 [pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg
+[win]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[exe]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-0.0.16-windows-x86_64-setup.exe
