@@ -20,8 +20,8 @@
 
 | Plattform | Version | Dateien |
 | --- | --- | --- |
-| Linux x86_64 | [0.0.14][linux] | [Archiv][archive] · [SHA256][sums] · [Signatur][sig] |
-| macOS 26+ · Apple Silicon | [0.0.13][mac] | [Desktop-Installer (.pkg)][pkg] |
+| Linux x86_64 | [0.0.16][linux] | [Archiv][archive] · [SHA256][sums] · [Signatur][sig] |
+| macOS 26+ · Apple Silicon | [0.0.16][mac] | [Desktop-Installer (.pkg)][pkg] |
 
 Das **Linux**-Paket enthält die Kommandozeilenschnittstelle (CLI), den Daemon und den signierten Runner. Lege das Archiv, die Prüfsummendatei und die Signatur für die Installation im selben Verzeichnis ab.
 
@@ -41,15 +41,15 @@ Lade alle drei Linux-Dateien über die obigen Links in ein leeres Verzeichnis he
 ```bash
 (
   set -e
-  url=https://github.com/aetronai/aetron-miner/releases/download/0.0.14
-  curl -fLO "$url/aetron-miner-linux-x86_64-0.0.14-75b2725.tar.gz"
+  url=https://github.com/aetronai/aetron-miner/releases/download/0.0.16
+  curl -fLO "$url/aetron-miner-linux-x86_64-0.0.16-f66addb.tar.gz"
   curl -fLO "$url/SHA256SUMS"
   curl -fLO "$url/SHA256SUMS.sig"
 )
 ```
 
 <details>
-<summary><strong>Signatur prüfen und Version 0.0.14 mit Bash installieren</strong></summary>
+<summary><strong>Signatur prüfen und Version 0.0.16 mit Bash installieren</strong></summary>
 
 Führe diesen Block im selben Verzeichnis aus. Vor dem Entpacken prüft das Skript den Signaturschlüssel des Releases, die Ed25519-Signatur von `SHA256SUMS` und die Prüfsumme des Archivs. Schlägt eine Prüfung fehl, bricht die Installation ab.
 
@@ -57,7 +57,7 @@ Führe diesen Block im selben Verzeichnis aus. Vor dem Entpacken prüft das Skri
 (
   set -euo pipefail
   test "$(id -u)" -ne 0 || { echo "Use a non-root account" >&2; exit 1; }
-  archive=aetron-miner-linux-x86_64-0.0.14-75b2725.tar.gz
+  archive=aetron-miner-linux-x86_64-0.0.16-f66addb.tar.gz
   export AETRON_RELEASE_KEY_FINGERPRINT=d1a447f32140c55c9bc1875ebe842ba21635fb7817bb1b6d270b01d2c71c66c6
   cat > aetron-release.pub.pem <<'EOF'
 -----BEGIN PUBLIC KEY-----
@@ -129,9 +129,9 @@ Mit `aetron-miner stop` beendest du die Engine und den Daemon. Bleibt der Auftra
 Der offizielle Client ist proprietär. Lade die Pakete unter [Releases][releases] herunter. Die von GitHub erzeugten Archive **Source code** enthalten nur die Dokumentation.
 
 [releases]: https://github.com/aetronai/aetron-miner/releases
-[linux]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.14
-[mac]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.13
-[archive]: https://github.com/aetronai/aetron-miner/releases/download/0.0.14/aetron-miner-linux-x86_64-0.0.14-75b2725.tar.gz
-[sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.14/SHA256SUMS
-[sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.14/SHA256SUMS.sig
-[pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.13/aetron-miner-slim-0.0.13-arm64.pkg
+[linux]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[mac]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[archive]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-linux-x86_64-0.0.16-f66addb.tar.gz
+[sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
+[sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
+[pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg

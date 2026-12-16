@@ -20,8 +20,8 @@
 
 | 平台 | 版本 | 文件 |
 | --- | --- | --- |
-| Linux x86_64 | [0.0.14][linux] | [压缩包][archive] · [SHA256][sums] · [签名][sig] |
-| macOS 26+ · Apple Silicon | [0.0.13][mac] | [桌面版安装包 (.pkg)][pkg] |
+| Linux x86_64 | [0.0.16][linux] | [压缩包][archive] · [SHA256][sums] · [签名][sig] |
+| macOS 26+ · Apple Silicon | [0.0.16][mac] | [桌面版安装包 (.pkg)][pkg] |
 
 **Linux** 压缩包中包含命令行工具（CLI）、守护进程和已签名的运行器。安装时，请将压缩包、校验和文件及签名文件放在同一目录中。
 
@@ -41,15 +41,15 @@
 ```bash
 (
   set -e
-  url=https://github.com/aetronai/aetron-miner/releases/download/0.0.14
-  curl -fLO "$url/aetron-miner-linux-x86_64-0.0.14-75b2725.tar.gz"
+  url=https://github.com/aetronai/aetron-miner/releases/download/0.0.16
+  curl -fLO "$url/aetron-miner-linux-x86_64-0.0.16-f66addb.tar.gz"
   curl -fLO "$url/SHA256SUMS"
   curl -fLO "$url/SHA256SUMS.sig"
 )
 ```
 
 <details>
-<summary><strong>使用 Bash 验证签名并安装 0.0.14</strong></summary>
+<summary><strong>使用 Bash 验证签名并安装 0.0.16</strong></summary>
 
 在同一目录中执行以下命令。解压前，脚本会检查发布密钥、`SHA256SUMS` 的 Ed25519 签名和压缩包的校验和。任何一项检查失败，安装都会停止。
 
@@ -57,7 +57,7 @@
 (
   set -euo pipefail
   test "$(id -u)" -ne 0 || { echo "Use a non-root account" >&2; exit 1; }
-  archive=aetron-miner-linux-x86_64-0.0.14-75b2725.tar.gz
+  archive=aetron-miner-linux-x86_64-0.0.16-f66addb.tar.gz
   export AETRON_RELEASE_KEY_FINGERPRINT=d1a447f32140c55c9bc1875ebe842ba21635fb7817bb1b6d270b01d2c71c66c6
   cat > aetron-release.pub.pem <<'EOF'
 -----BEGIN PUBLIC KEY-----
@@ -129,9 +129,9 @@ aetron-miner status
 官方客户端是闭源软件。请从 [Releases][releases] 下载安装包。GitHub 自动生成的 **Source code** 压缩包仅包含文档。
 
 [releases]: https://github.com/aetronai/aetron-miner/releases
-[linux]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.14
-[mac]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.13
-[archive]: https://github.com/aetronai/aetron-miner/releases/download/0.0.14/aetron-miner-linux-x86_64-0.0.14-75b2725.tar.gz
-[sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.14/SHA256SUMS
-[sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.14/SHA256SUMS.sig
-[pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.13/aetron-miner-slim-0.0.13-arm64.pkg
+[linux]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[mac]: https://github.com/aetronai/aetron-miner/releases/tag/0.0.16
+[archive]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-linux-x86_64-0.0.16-f66addb.tar.gz
+[sums]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS
+[sig]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/SHA256SUMS.sig
+[pkg]: https://github.com/aetronai/aetron-miner/releases/download/0.0.16/aetron-miner-slim-0.0.16-arm64.pkg
